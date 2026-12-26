@@ -17,7 +17,10 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
+ requestHelp:'Contact support', paused:'Only Free is available. New subscriptions are paused.',
+ replyEmail:'Reply email', messageLabel:'Message', sendMessage:'Send message', sending:'Sending…', sent:'Message received. We’ll reply by email.', failed:'Your message wasn’t saved. Check your connection and try again.', 
+ skipMain:'Skip to content',menuLabel:'Menu',madeBy:'Made with ShipSite.ai',returnTool:'Match product images',
+ badCsv:'Save the file as a UTF-8 comma-separated CSV and try again.', badHeader:'Use one column headed SKU.', badRow:'Check the field count and SKU on CSV row', noItems:'Add at least one product below the SKU header.', rowLimit:'Free batches allow 200 rows. Choose a smaller CSV.', photoLimit:'Free batches allow 200 images. Choose fewer files.', badPhotos:'Choose JPEG, PNG, GIF, AVIF or WebP files.', full:'Full filename stem', numbered:'Numbered image', duplicate:'Duplicate filename', ambiguous:'Multiple possible rows', noMatch:'No matching SKU', missing:'No confirmed image', manual:'Confirmed by hand', undone:'Confirmation undone', tool:'Match images by SKU', chooseCsv:'Choose CSV', chooseImages:'Choose images', csv:'Product CSV', photos:'Product images', csvHint:'Include a SKU column', photoHint:'Name each file by SKU', rows:'rows', images:'images', needBoth:'Add CSV and images', needCsv:'Add a CSV', needImages:'Add images', download:'Download both CSVs (.zip)', downloadError:'Could not create the ZIP. Try downloading again.', daily:'You’ve used today’s free batch in this browser. Try again tomorrow.', running:'Checking filenames…', hint:'One free batch a day. Your files stay in this browser.', confirm:'Confirm', undo:'Undo', row:'Row', confirmed:'confirmed', review:'to review', missingLabel:'Products without confirmed images', sample:'Sample batch', trySample:'Try this sample', resume:'Back to my batch', reset:'Clear batch', delivered:'ZIP prepared.', feedback:'Send feedback', skip:'Skip to content', menu:'Menu', credit:'Built with ShipSite', closing:'Match product images', faq:'Frequently asked questions',
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 
