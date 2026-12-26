@@ -8,21 +8,21 @@
     {
       "id": "request-a-refund",
       "title": "Request a refund",
-      "body": "Use the [billing contact form](/contact/) and include your receipt or transaction ID, the charge date and amount, and what went wrong. Do not send full card details or passwords."
+      "body": "New subscriptions are paused. For a previous payment, use the [billing contact form](/contact/). Include your receipt or transaction ID, the charge date and amount, and what went wrong. Leave out passwords and full card details."
     },
     {
       "id": "cancel-renewal",
       "title": "Stop the next renewal",
-      "body": "Ask to cancel before your next billing date if you want to prevent another charge. Cancelling a subscription does not by itself request a refund for a past payment."
+      "body": "Ask to cancel before your next billing date to prevent another charge. If you also want a past payment refunded, request that separately in your message. Cancellation alone does not request a refund."
     },
     {
       "id": "report-a-tool-problem",
       "title": "Report a tool problem",
-      "body": "If a paid batch failed, describe where it stopped and what you expected. Start with a short example rather than attaching your product CSV or other local files.",
+      "body": "If a batch failed, tell us whether it stopped while reading the CSV, reviewing matches or saving the ZIP. Keep your catalog and photos private.",
       "items": [
         {
           "title": "Matching issues",
-          "body": "Say whether the issue involves image filenames, duplicate SKUs, or missing images. If the tool sent a match to manual review, say what happened when you tried to resolve it."
+          "body": "Give an invented SKU and filename with the same pattern as yours. Tell us which rows the matcher suggested, what happened when you confirmed one, and which row you expected in the download."
         }
       ]
     }

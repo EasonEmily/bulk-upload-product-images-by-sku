@@ -8,47 +8,47 @@
     {
       "id": "acceptable-use",
       "title": "Acceptable Use",
-      "body": "Use the site lawfully. Only process files and content you have the right to use, do not use it to infringe anyone else's copyright or other rights, do not try to disrupt, overload or get around how the site works, and do not scrape it at volume with automated tools. Use that breaks these rules may be blocked."
+      "body": "Only use catalogs and photos you have permission to process. Respect copyright and other rights. Do not disrupt or overload the service, circumvent usage limits or scrape the site in bulk. We may block unlawful use or activity that violates these rules."
     },
     {
       "id": "warranty-boundary",
       "title": "Warranty Boundary",
-      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important."
+      "body": "The service is provided as is, without express or implied warranties of accuracy, availability or fitness for a particular purpose. Check both CSV lists before relying on a match. For example, a filename may match an SKU even when the photo shows the wrong product."
     },
     {
       "id": "liability",
       "title": "Liability",
-      "body": "To the extent the law allows, the operator is not liable for any indirect, incidental or consequential loss arising from using or being unable to use the site, including loss of data or files. Keep a copy of your original files."
+      "body": "Keep your original catalog and images. To the extent permitted by law, the operator is not liable for indirect, incidental or consequential losses, including loss of files or data, resulting from use of the service or inability to use it."
     },
     {
       "id": "termination",
       "title": "Termination",
-      "body": "You can stop using the site at any time. The operator may suspend or end access for use that breaks these terms, and may change or close the site or any feature of it; what happens to the remaining period of a paid plan is set out in the refund policy."
+      "body": "You can stop using the service at any time. The operator may suspend or end access for violations of these terms and may change or discontinue features or the service. For questions about a previous payment, see the [refund policy](/refund/)."
     },
     {
       "id": "non-affiliation",
       "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "body": "The site is independent. No product or trademark holder mentioned here sponsors, endorses or is affiliated with it. All trademarks belong to their respective owners."
     },
     {
       "id": "terms",
       "title": "Terms",
-      "body": "By using Bulk Upload Product Images By Sku you agree to these terms. If you do not agree, please stop using the site. The basic tool is free to use; use beyond the free allowance needs an account, and the price, renewal, cancellation and refund of a paid plan are as stated on the pricing page and in the refund policy."
+      "body": "By using Bulk Upload Product Images By Sku, you agree to these terms. If you disagree, please stop using the site. The [matching tool](/) is free within the limits on the [pricing page](/pricing/). New paid subscriptions are paused."
     },
     {
       "id": "your-content",
       "title": "Your Content",
-      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, and processing that runs in your browser does not send your content to the operator. You are responsible for the content you provide and for how you use the results."
+      "body": "You keep ownership of your catalog, images and settings. The browser processes them only for the check you request and does not send them to the operator. You are responsible for your inputs and for how you use the downloaded lists."
     },
     {
       "id": "intellectual-property",
       "title": "Intellectual Property",
-      "body": "The site's text, design, code and images belong to the operator of Bulk Upload Product Images By Sku or its licensors. You may use the results you create with the site's tools for personal or commercial purposes; you may not copy or resell the site itself without permission."
+      "body": "You can use your results for personal or commercial work. The site’s text, design, code and images belong to the operator or its licensors. You may not copy or resell the site itself without permission."
     },
     {
       "id": "changes-to-these-terms",
       "title": "Changes To These Terms",
-      "body": "These terms may change as the site changes. The updated terms are published on this page and apply from then on; continuing to use the site after an update means you accept them."
+      "body": "We publish changes here. Updated terms apply from publication, and continued use after an update means you accept them."
     }
   ],
   "schema": {

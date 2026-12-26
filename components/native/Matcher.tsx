@@ -6,7 +6,7 @@ import type {UiStrings} from '@/lib/ui-strings';
 
 type Batch={products:Product[],csv:string,names:string[],pairs:Pair[]};
 const blank:Batch={products:[],csv:'',names:[],pairs:[]};
-const today=()=>new Date().toISOString().slice(0,10);
+const today=()=>new Date().toDateString();
 export default function Matcher({t}:{t:UiStrings}){
  const [batch,setBatch]=useState(blank), [demo,setDemo]=useState<Batch|null>(null);
  const [over,setOver]=useState(''),[issue,setIssue]=useState({where:'',text:''});

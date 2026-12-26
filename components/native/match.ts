@@ -22,7 +22,7 @@ export function readCatalog(text:string,u:Labels){
 }
 export function match(products:Product[],names:string[],u:Labels):Pair[]{
  return names.map(name=>{
-  const stem=name.replace(/\.[^.]+$/,''),base=stem.replace(/[-_ ]\d+$/,'');
+  const stem=name.replace(/\.[^.]+$/,''),base=stem.replace(/(?:[-_ ]\d+| ?\(\d+\))$/,'');
   const choices=products.filter(p=>p.sku===stem||p.sku===base).map(product=>({product,reason:product.sku===stem?u.full:u.numbered}));
   const duplicate=names.indexOf(name)!==names.lastIndexOf(name);
   return {name,choices,duplicate,selected:choices.length===1&&!duplicate?choices[0].product.row:null,manual:false};

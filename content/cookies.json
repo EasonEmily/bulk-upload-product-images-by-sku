@@ -8,12 +8,12 @@
     {
       "id": "cookies",
       "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "body": "The [SKU matcher](/) uses no non-essential cookies. There is no consent banner. If we introduce analytics or advertising cookies, we will update this policy first and ask for consent before using them.\n\nWhen you download your own ZIP, the browser saves the date in local storage to apply the daily allowance. This record is separate from analytics. It contains no product rows, filenames or images.\n\nThe live site counts page views and actions in aggregate without cookies, device storage, visitor IDs or session IDs. Counts are not linked to each other or to you. Browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
       "id": "non-affiliation",
       "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "body": "This independent site has no affiliation with or sponsorship or endorsement from the products or trademark holders it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {

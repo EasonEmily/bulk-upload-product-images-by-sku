@@ -8,61 +8,33 @@
       "label": "Check a batch free",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Start the Review trial",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "review"
-    },
-    {
-      "label": "Subscribe to Review yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "review-year"
-    },
-    {
-      "label": "Subscribe to Catalog monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "catalog"
-    },
-    {
-      "label": "Subscribe to Catalog yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "catalog-year"
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Choose your plan",
-      "body": "Card payment through hosted checkout. See [payment privacy](/privacy/).",
+      "title": "Compare plans",
+      "body": "Review and Catalog prices are shown for reference. The [privacy policy](/privacy/) explains how the free tool handles your files.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Check matches, undo decisions, and download both CSV lists in one ZIP. 1 batch a day per browser, up to 200 CSV rows and 200 images per batch. No account required."
+          "body": "$0. Check matches, undo decisions and download both CSV lists in one ZIP. One batch a day per browser, up to 200 CSV rows and 200 images. No account required."
         },
         {
           "title": "Review",
-          "body": "$0 today. ~~$4.99/month~~. 5 days free for first-time customers, then $4.99/month. Fix one repeated filename pattern across the batch. 120 batches per month; up to 2,000 CSV rows and 2,000 images per batch. One rule per batch."
+          "body": "$0 for the first 5 days for first-time customers, then $4.99/month. Correct one recurring filename pattern per batch. 120 batches per month, up to 2,000 rows and 2,000 images each."
         },
         {
           "title": "Review",
-          "body": "$4.16/month equivalent, save 16.7%, billed $49.90 yearly. 120 batches per month; up to 2,000 CSV rows and 2,000 images per batch. One rule per batch."
+          "body": "$4.16 per month on the yearly plan. Save 16.7%, billed $49.90 yearly."
         },
         {
           "title": "Catalog",
-          "body": "$9.99/month. Combine naming rules and group remaining conflicts by reason. 480 batches per month; up to 10,000 CSV rows and 10,000 images per batch. Up to five rules per batch."
+          "body": "$9.99 per month. Combine up to five rules per batch and review remaining conflicts by reason. 480 batches per month, up to 10,000 rows and 10,000 images each."
         },
         {
           "title": "Catalog",
-          "body": "$8.33/month equivalent, save 16.7%, billed $99.90 yearly. 480 batches per month; up to 10,000 CSV rows and 10,000 images per batch. Up to five rules per batch."
+          "body": "$8.33 per month on the yearly plan. Save 16.7%, billed $99.90 yearly."
         }
       ]
     },
@@ -102,26 +74,26 @@
     },
     {
       "id": "faq",
-      "title": "Billing questions",
-      "body": "The hosted checkout shows any applicable tax."
+      "title": "Batch and billing questions",
+      "body": ""
     }
   ],
   "faq": [
     {
-      "question": "When will I be charged?",
-      "answer": "Checkout shows your first charge date if you qualify for a trial. Subscriptions renew at the listed rate for your billing period unless cancelled."
+      "question": "Does trying the sample use my free batch?",
+      "answer": "No. Your allowance is used when you download a ZIP for your own files. Keep that batch open to revise a match and download it again."
     },
     {
-      "question": "How do I stop renewal?",
-      "answer": "Cancel from your account before the next charge, including before the trial ends if you do not want it to convert to a paid subscription."
+      "question": "When can I export another batch?",
+      "answer": "The free allowance resets at local midnight. Choosing a different CSV or set of images starts a new batch. Paid plan allowances are monthly even with yearly billing and do not roll over."
     },
     {
-      "question": "What if the paid result isn’t delivered?",
-      "answer": "See the [refund policy](/refund/) for eligibility and how to request a refund."
+      "question": "Can I start a trial?",
+      "answer": "No. New trials and subscriptions are paused. You can use Free without entering any payment details."
     },
     {
-      "question": "What counts as one batch?",
-      "answer": "A new batch counts when it first generates candidates for one product CSV and one group of images. Changing rules, reviewing again, or downloading again does not count as a new batch. Paid allowances reset each subscription month, including on yearly billing, and do not roll over."
+      "question": "Who can help with a previous charge?",
+      "answer": "Use the [contact form](/contact/) with your receipt ID and charge date. See the [refund policy](/refund/) for what to include when requesting a refund."
     }
   ],
   "schema": {
