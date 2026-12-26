@@ -1,0 +1,29 @@
+{
+  "title": "Bulk Upload Product Images By Sku | Terms",
+  "description": "Terms for using the catalog matching tool and reviewing its results.",
+  "h1": "Terms of service",
+  "heroText": "This is an independent site run by its owner. It is not affiliated with the brands it names.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Use files you can share",
+      "body": "Work only with files you have permission to use. Do not use the site unlawfully or interfere with its operation."
+    },
+    {
+      "id": "result-boundaries",
+      "title": "Check results before import",
+      "body": "The tool is provided as is, without a guarantee that pairings are correct or suitable for your store. You are responsible for verifying the lists before you use them in an import.",
+      "items": [
+        {
+          "title": "Limits of liability",
+          "body": "To the extent permitted by law, the site is not liable for indirect losses from relying on a pairing or using an exported list. These terms do not limit rights that cannot legally be waived."
+        },
+        {
+          "title": "Ending access",
+          "body": "You can stop using the tool at any time. Access may be suspended or ended for misuse; see the [refund policy](/refund/) for purchase issues."
+        }
+      ]
+    }
+  ]
+}

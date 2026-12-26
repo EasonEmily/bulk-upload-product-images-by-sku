@@ -1,0 +1,702 @@
+{
+  "title": "Bulk Upload Product Images By Sku",
+  "description": "Match local product photos to SKUs, review conflicts, and export two checked lists before you import.",
+  "brandName": "Bulk Upload Product Images By Sku",
+  "domain": "bulk-upload-product-images-by-sku.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Bulk Upload Product Images By Sku | Free Import Check",
+    "description": "Bulk Upload Product Images by SKU starts with a free check. Match local photos to your catalog and review exceptions before import.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "SKU preflight",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "9f89894176f4ac32be83d67572dd029f62e86349645e819ec3de18049c0e5f6f",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:4c22bae219f48e38cb093b5fb256955dfff996943ce9ca2425f26d51226e6ec7",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Bulk Upload Product Images By Sku | Privacy",
+    "description": "See what stays in your browser and what is handled for sign-in and checkout.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "2e4a5ebc8fa3a8d6dec87005335a918b73fcf4534e95c10b9cc41891f9c001b6",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:1b5c87f5837fcff387f0706e9ae57e1c84d62ad3b9575c93b025d4120721482a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Bulk Upload Product Images By Sku | Pricing",
+    "description": "Compare product image SKU matching plans for occasional checks, repeated filename patterns, and larger catalogs.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:2ed21af22fa3f2f49c0f9ba2102a6077c550fa8e53d8b9edbd6fec9bd2114f6d",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Bulk Upload Product Images By Sku | Contact",
+    "description": "Send a question about a filename match, feature, payment or privacy request.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Bulk Upload Product Images By Sku | Contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a35f26aa8ee7f3422203cfd7144ed7befe8c87549c21340dc197ba146a4779a9",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:4f25ee471986b943de6091d1dff7e3a3ad96417d2d59399e1d6af900345aaf24",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Bulk Upload Product Images By Sku | Terms",
+    "description": "Terms for using the catalog matching tool and reviewing its results.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Bulk Upload Product Images By Sku | Terms",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "8c6901d7dd63593889a6d65831ab3366dc7271a00123b5abeb7942363539d1da",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8f05d53a76b09905c38ffbe920f6d7296ec37f7d28074eea602580ad31a97e64",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Bulk Upload Product Images By Sku | Cookies",
+    "description": "Learn which cookies sign-in and checkout need and how to clear them.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Bulk Upload Product Images By Sku | Cookies",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "ffeb629cc4e38e769ef4b3d904c8e75583163ccedc8fdb789b4b427f5f9bd568",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:c88e8ee258bd2e85b3743eda89bf6298d697b92bb589213f5c2c287fc8326373",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Bulk Upload Product Images By Sku | Refund Policy",
+    "description": "Find out how to request a refund, report a billing error, or ask to stop your subscription from renewing.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Bulk Upload Product Images By Sku | Refund Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "1218be6f81a7ba872cba1808f4d50249f1f851e42875fb11f48f7eaaf65b2646",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d50b9d447bc61bcefcc21a681fc951af856c085cba51dae462929ea2a7370e68",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  }
+],
+  "nav": [
+  {
+    "label": "SKU preflight",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#ffccdd",
+  "surface": "#ffffff",
+  "text": "#311423",
+  "accent": "#99003e",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "heroComposition": "",
+  "dataDisplay": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "responsive",
+  "motionMotifs": [],
+  "typeScale": 1.32,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#ffccdd",
+    "surface": "#ffffff",
+    "text": "#311423",
+    "accent": "#99003e",
+    "secondary": "#ff91b6",
+    "gradient": {
+      "angle": 180,
+      "from": "#f3b4ca",
+      "to": "#e08fad"
+    },
+    "font": "'Public Sans', sans-serif",
+    "headingFont": "'Barlow Condensed', sans-serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1,
+      "section": 1.1
+    },
+    "textureOpacity": 0
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Which row owns this photo?",
+    "lede": "Match local filenames to catalog rows and download separate lists for confirmed photos and unresolved items."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero"
+      },
+      {
+        "type": "tool",
+        "variant": "双投放区收成逐图分叉签",
+        "capability": "sku-match"
+      },
+      {
+        "type": "steps",
+        "source": "inputs-and-example"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "review-and-handoff",
+            "span": 8
+          },
+          {
+            "type": "media",
+            "source": "review-and-handoff",
+            "span": 4
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "source": "back-to-tool"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "联系表单与发送状态"
+        },
+        {
+          "type": "prose",
+          "source": "message-details"
+        },
+        {
+          "type": "prose",
+          "source": "store-help"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "work-files"
+        },
+        {
+          "type": "prose",
+          "source": "account-and-payment"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "acceptable-use"
+        },
+        {
+          "type": "prose",
+          "source": "result-boundaries"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "essential-cookies"
+        },
+        {
+          "type": "prose",
+          "source": "clear-cookies"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "request-a-refund"
+        },
+        {
+          "type": "prose",
+          "source": "cancel-renewal"
+        },
+        {
+          "type": "prose",
+          "source": "report-a-tool-problem"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "双投放区收成逐图分叉签",
+          "capability": "sku-match"
+        },
+        {
+          "type": "steps",
+          "source": "inputs-and-example"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "source": "review-and-handoff",
+              "span": 8
+            },
+            {
+              "type": "media",
+              "source": "review-and-handoff",
+              "span": 4
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "back-to-tool"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "sku-match",
+    "title": "SKU preflight",
+    "jtbd": "Match local image filenames to SKU rows in a product CSV, show reasoned candidates for review and reversible confirmation, and download confirmed and unresolved CSV lists in a ZIP.",
+    "inputs": [
+      {
+        "id": "catalog",
+        "kind": "file",
+        "label": "Product CSV",
+        "required": true,
+        "typical": {
+          "kind": "document",
+          "profile": "UTF-8 product CSV, 150 rows, 60 KB"
+        }
+      },
+      {
+        "id": "photos",
+        "kind": "file",
+        "label": "Product images",
+        "required": true,
+        "multiple": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "12 MP catalog JPEG, 3 MB"
+        }
+      }
+    ],
+    "output": {
+      "label": "Download CSV lists (ZIP)",
+      "description": "逐图比对完整主名和去编号主名，唯一无冲突自动确认；原行理由与撤销，以及 confirmed-matches.csv 和 needs-review.csv，包括缺图。"
+    },
+    "acceptance": [
+      {
+        "id": "paired",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "AA.png"
+          }
+        ],
+        "actions": [
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "AA.png"
+          },
+          {
+            "do": "download",
+            "target": "@primary",
+            "type": "zip"
+          }
+        ],
+        "files": {
+          "catalog": {
+            "name": "products.csv",
+            "mimeType": "text/csv",
+            "base64": "U0tVCkFBCg=="
+          },
+          "photos": {
+            "name": "AA.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="
+          }
+        }
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "本地打包 Papa Parse 与 JSZip，不发送文件。"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Match local image filenames to SKU rows in a product CSV, show reasoned candidates for review and reversible confirmation, and download confirmed and unresolved CSV lists in a ZIP."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "0bdd675d1ee61aee89f2770a3637c80933e10e16170fc06762f5ac7682e7508c",
+  "assetPlan": [
+  {
+    "path": "/images/entities/studio-suffix.svg",
+    "subject": "A studio adds _front to filenames",
+    "purpose": "",
+    "alt": "A studio adds _front to filenames",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "studio-suffix",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/supplier-suffixes.svg",
+    "subject": "Several suppliers use different suffixes",
+    "purpose": "",
+    "alt": "Several suppliers use different suffixes",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "supplier-suffixes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#ffccdd;--surface:#ffffff;--surface-alt:#ff91b6;--text:#311423;--accent:#99003e;--on-accent:#fff;--line:#78223f;--radius:16px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;line-height:1.6}h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:700}.ss-tool{background:var(--surface-alt);border-radius:var(--radius)}.ss-drop{background:white;border:2px dashed var(--line);border-radius:10px}.ss-primary{background:var(--accent);color:white;border-radius:8px}.ss-primary:hover{background:#76002e}.ss-primary[aria-disabled=true]{background:#ffccdd;color:#61233d}.ss-secondary,input,select,textarea{border:2px solid var(--line);background:white;color:var(--text);border-radius:8px}.ss-secondary:hover,.ss-drop:hover{background:#ffeaf2}.ss-drop.drag-over{background:#ffccdd;border-style:solid}button:active{transform:translateY(2px);filter:brightness(.85)}button:disabled{background:#e6c7d3;color:#573044}:focus-visible{outline:3px solid #311423;outline-offset:3px}a{color:#74002a;text-underline-offset:.18em}[data-state=success] [data-tool-output]{animation:land .18s ease-out}@keyframes land{from{opacity:0;transform:translateY(4px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "sku-match"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Catalog",
+    "links": [
+      {
+        "label": "SKU preflight",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Independent of Sellbrite and WooCommerce."
+}

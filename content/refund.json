@@ -1,0 +1,36 @@
+{
+  "title": "Bulk Upload Product Images By Sku | Refund Policy",
+  "description": "Find out how to request a refund, report a billing error, or ask to stop your subscription from renewing.",
+  "h1": "Refund Policy",
+  "heroText": "If you were charged in error or did not receive the paid access you purchased, contact us to request a refund. This policy does not limit any refund rights you have under applicable law.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "request-a-refund",
+      "title": "Request a refund",
+      "body": "Use the [billing contact form](/contact/) and include your receipt or transaction ID, the charge date and amount, and what went wrong. Do not send full card details or passwords."
+    },
+    {
+      "id": "cancel-renewal",
+      "title": "Stop the next renewal",
+      "body": "Ask to cancel before your next billing date if you want to prevent another charge. Cancelling a subscription does not by itself request a refund for a past payment."
+    },
+    {
+      "id": "report-a-tool-problem",
+      "title": "Report a tool problem",
+      "body": "If a paid batch failed, describe where it stopped and what you expected. Start with a short example rather than attaching your product CSV or other local files.",
+      "items": [
+        {
+          "title": "Matching issues",
+          "body": "Say whether the issue involves image filenames, duplicate SKUs, or missing images. If the tool sent a match to manual review, say what happened when you tried to resolve it."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "url": "https://site.example/refund/"
+  }
+}

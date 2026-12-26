@@ -1,0 +1,34 @@
+{
+  "title": "Bulk Upload Product Images By Sku | Privacy",
+  "description": "See what stays in your browser and what is handled for sign-in and checkout.",
+  "h1": "Privacy policy",
+  "heroText": "This policy covers the [matching tool](/) and purchases of [paid plans](/pricing/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "work-files",
+      "title": "Catalog files and settings",
+      "body": "Your browser processes your CSV, images and matching settings for the check. The work files are not uploaded or kept after the request unless you save them yourself."
+    },
+    {
+      "id": "account-and-payment",
+      "title": "Account and payment records",
+      "body": "The sign-in provider handles your email for account access, purchases and related notices. The hosted payment provider holds payment details; this site does not hold them.",
+      "items": [
+        {
+          "title": "Access, correction or deletion",
+          "body": "Your account email is kept while the account is open and deleted on request after closure. Use the [contact form](/contact/) to ask about, correct or request deletion of your account data."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Bulk Upload Product Images By Sku"
+    }
+  }
+}

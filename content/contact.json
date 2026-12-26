@@ -1,0 +1,37 @@
+{
+  "title": "Bulk Upload Product Images By Sku | Contact",
+  "description": "Send a question about a filename match, feature, payment or privacy request.",
+  "h1": "Contact",
+  "heroText": "Send a message using the form on this page.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "message-details",
+      "title": "What to include",
+      "body": "",
+      "items": [
+        {
+          "title": "Unexpected match",
+          "body": "Share a made-up SKU and filename that reproduce the issue, the match you got, and the match you expected."
+        },
+        {
+          "title": "Feature request",
+          "body": "Describe the naming pattern or catalog task you cannot complete today."
+        },
+        {
+          "title": "Billing",
+          "body": "Include the order reference and the email used at checkout. Never include a card number."
+        },
+        {
+          "title": "Privacy request",
+          "body": "Tell us what you want to access, correct or delete. Leave customer details out of your message."
+        }
+      ]
+    },
+    {
+      "id": "store-help",
+      "title": "Help with your store",
+      "body": "For help publishing products or undoing a store import, contact your store platform's support."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Bulk Upload Product Images By Sku",
+  "short_name": "Bulk Upload Product Imag",
+  "description": "Match local product photos to SKUs, review conflicts, and export two checked lists before you import.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffccdd",
+  "theme_color": "#ffccdd",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

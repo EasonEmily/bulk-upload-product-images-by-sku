@@ -1,0 +1,101 @@
+{
+  "title": "Bulk Upload Product Images By Sku | Free Import Check",
+  "description": "Bulk Upload Product Images by SKU starts with a free check. Match local photos to your catalog and review exceptions before import.",
+  "h1": "Bulk Upload Product Images By Sku",
+  "heroText": "Bulk Upload Product Images By Sku checks your catalog before import. It does not upload photos to your store or publish products. Run one free batch per browser per day, with up to 200 CSV rows and 200 images. No account required. See [how your files are handled](/privacy/).",
+  "ctas": [
+    {
+      "label": "Compare plans for repeat batches",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "inputs-and-example",
+      "title": "Prepare your files",
+      "body": "Start with a product CSV and the local files you plan to import. Use the SKU column that identifies the exact product or variant, not the title or the parent product code.",
+      "steps": [
+        {
+          "title": "Keep SKUs as text",
+          "body": "Preserve leading zeros when saving from a spreadsheet. If your table says 0012 but your spreadsheet exports 12, a photo named 0012.jpg no longer has the same identifier. Check the saved CSV if you suspect a change."
+        },
+        {
+          "title": "Name related photos",
+          "body": "The [WooCommerce community example](https://www.reddit.com/r/woocommerce/comments/zo4auo/uploading_product_images_name_the_jpg_by_sku/) uses BT221 (1).jpg and BT221 (2).jpg for BT221 (read December 26, 2026). The tool checks the full filename stem and the stem without that numbered ending."
+        }
+      ]
+    },
+    {
+      "id": "review-and-handoff",
+      "title": "Check the handoff",
+      "body": "Read the reason next to each candidate before handing the batch to whoever runs the import. A filename can point to more than one row even if the photos look right.",
+      "steps": [
+        {
+          "title": "Resolve conflicting candidates",
+          "body": "If the catalog also has a SKU named BT221 (2), the second image now has two possible rows. Duplicate SKUs also need manual review. Choose the intended row only if you can verify it against your catalog."
+        },
+        {
+          "title": "Save the two lists",
+          "body": "The CSV export is one ZIP with separate lists for confirmed matches and unresolved items, including unmatched images and missing images. Undo a confirmation before downloading if you want that pairing out of the confirmed list."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Before you import",
+      "body": "Keep the original catalog and image folder together until you have checked the import in your store."
+    },
+    {
+      "id": "back-to-tool",
+      "title": "Check your next batch",
+      "body": "Match your files before you import."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does a numbered filename set the main photo?",
+      "answer": "No. The number can help identify a group of photos, but the pairing does not set image order or choose a main photo. Decide which view should appear first and set that order in your import workflow."
+    },
+    {
+      "question": "Can I upload this ZIP to Sellbrite?",
+      "answer": "No. [Sellbrite’s image import guide](https://support.sellbrite.com/en/articles/3367228-how-to-import-images-using-a-zip-file) calls for a ZIP of actual images in folders named for each SKU (read December 26, 2026). Use the checked list as a reference when assembling that separate upload."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Bulk Upload Product Images By Sku",
+    "url": "https://site.example/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does a numbered filename set the main photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The number can help identify a group of photos, but the pairing does not set image order or choose a main photo. Decide which view should appear first and set that order in your import workflow."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I upload this ZIP to Sellbrite?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Sellbrite’s image import guide calls for a ZIP of actual images in folders named for each SKU (read December 26, 2026). Use the checked list as a reference when assembling that separate upload."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

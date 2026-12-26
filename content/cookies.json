@@ -1,0 +1,19 @@
+{
+  "title": "Bulk Upload Product Images By Sku | Cookies",
+  "description": "Learn which cookies sign-in and checkout need and how to clear them.",
+  "h1": "Cookie policy",
+  "heroText": "This site does not use advertising or tracking cookies.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "essential-cookies",
+      "title": "Sign-in and checkout",
+      "body": "Only cookies needed for sign-in and hosted checkout are used. These are necessary for the actions you request, so there is no optional cookie consent to give."
+    },
+    {
+      "id": "clear-cookies",
+      "title": "Clear cookies",
+      "body": "Clear this site's cookies in your browser settings to remove them. This can sign you out; see the [privacy policy](/privacy/) for how account and payment details are handled."
+    }
+  ]
+}
