@@ -79,6 +79,6 @@ export default function Matcher({t}:{t:UiStrings}){
  </div></div>}
  {demo?<button className="link" onClick={sample}>{t.resume}</button>:csv||names.length?<button className="link" disabled={working} onClick={()=>{reset();latest.current=blank;setBatch(blank)}}>{t.reset}</button>:<small>{t.hint}</small>}
  </ToolFrame>
- {!demo&&<div className="example" data-shipsite-sample=""><strong>{t.sample}</strong><span>{samplePair.name} : {samplePair.choices[0].product.sku} ({samplePair.choices[0].reason})</span><button className="link" disabled={working} onClick={()=>{sample();document.getElementById('tool')?.scrollIntoView()}}>{t.trySample}</button></div>}
+ {!demo&&<div id="sample-batch" className="example" data-shipsite-sample=""><strong>{t.sample}</strong><span>{samplePair.name} : {samplePair.choices[0].product.sku} ({samplePair.choices[0].reason})</span><button className="link" disabled={working} onClick={()=>{sample();document.getElementById('tool')?.scrollIntoView()}}>{t.trySample}</button></div>}
  </div>
 }

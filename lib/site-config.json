@@ -45,6 +45,21 @@
     "lastModified": "2026-12-26"
   },
   {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "About Bulk Upload Product Images by SKU",
+    "description": "See why TOTE-2.jpg matches two catalog rows, which product records can settle the question, and how to save an uncertain match for review before import.",
+    "index": true,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "tool_adjacent",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "coverageMode": "inherited_template",
+    "lastModified": "2026-12-26"
+  },
+  {
     "path": "/privacy/",
     "contentKey": "privacy",
     "title": "Bulk Upload Product Images By Sku | Privacy",
@@ -669,6 +684,10 @@
       {
         "label": "Pricing",
         "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
       },
       {
         "label": "Contact",
