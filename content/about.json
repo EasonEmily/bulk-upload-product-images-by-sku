@@ -1,0 +1,64 @@
+{
+  "title": "About Bulk Upload Product Images by SKU",
+  "description": "See why TOTE-2.jpg matches two catalog rows, which product records can settle the question, and how to save an uncertain match for review before import.",
+  "h1": "Why can one product photo match two SKUs?",
+  "heroText": "Is TOTE-2.jpg the second photo of a canvas bag or a photo of a small bag? Both answers fit the sample catalog. The pre-import check compares filenames with SKUs. It cannot see which bag is in the photo or upload images to your store.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "filename-matches",
+      "title": "Two readings of TOTE-2.jpg",
+      "body": "In the [sample batch](/#sample-batch), choose **Try this sample** to see both candidates. The tool checks the filename without its extension, then checks it again without the numbered ending. Neither match takes priority, so the photo stays unconfirmed.",
+      "items": [
+        {
+          "title": "**TOTE** · Row 3",
+          "body": "**Canvas bag — Numbered image.** If -2 is a photo number, removing it from TOTE-2 leaves TOTE. The file could be the second view of the canvas bag."
+        },
+        {
+          "title": "**TOTE-2** · Row 4",
+          "body": "**Small bag — Full filename stem.** Removing only .jpg leaves TOTE-2, exactly the SKU on this row. Here, -2 is part of the product identifier."
+        }
+      ]
+    },
+    {
+      "id": "product-evidence",
+      "title": "Which bag does the photo belong to?",
+      "body": "The product titles help you review the candidates, but they do not determine the match. Look for a record that connects this particular file to a product or variant.",
+      "steps": [
+        {
+          "title": "Check the original catalog.",
+          "body": "Compare rows 3 and 4 with the product records. Verify that TOTE and TOTE-2 are distinct SKUs rather than assuming the shorter code is the right one."
+        },
+        {
+          "title": "Check the variant records.",
+          "body": "Look up the size, color or supplier item number associated with the photo. If the supplier’s image list ties this file to the small bag sold as TOTE-2, confirm row 4."
+        },
+        {
+          "title": "Check the supplier’s numbering rule.",
+          "body": "Ask whether the supplier appends -1, -2 and -3 to successive views of the same item. If the shot list identifies TOTE-2.jpg as view 2 of TOTE, confirm row 3. A similar-looking filename alone is not enough."
+        }
+      ]
+    },
+    {
+      "id": "unresolved-export",
+      "title": "When the records don’t settle it",
+      "body": "Leave the photo unconfirmed rather than guessing. If you already chose a row, select **Undo** before downloading both CSVs in the ZIP. Save the ZIP before leaving the tool.",
+      "items": [
+        {
+          "title": "**needs-review.csv**",
+          "body": "One line keeps TOTE-2.jpg with both candidate SKUs, their original CSV row numbers, product names and matching reasons. Separate lines with a blank Image field identify products that still have no confirmed photo."
+        },
+        {
+          "title": "**confirmed-matches.csv**",
+          "body": "The unresolved photo stays out of this list. If you confirm a candidate before downloading, the list records the chosen row and its matching reason instead."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Bulk Upload Product Images by SKU",
+    "url": "https://site.example/about/"
+  }
+}
